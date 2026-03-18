@@ -1,0 +1,54 @@
+﻿@model IEnumerable<QLChamSocThuCung.Models.Pet>
+
+<h2>Danh sách thú cưng</h2>
+
+<form asp-action="Index" method="get" class="d-flex gap-2">
+    <input type="text" name="search" placeholder="Tìm thú cưng..." class="form-control" style="width:200px;">
+    <button type="submit" class="btn btn-primary">Tìm</button>
+    <a asp-action="Create" class="btn btn-success">Thêm thú cưng</a>
+</form>
+
+<table class="table table-bordered table-striped mt-3">
+    <thead class="table-dark">
+        <tr>
+            <th>ID</th>
+            <th>Tên</th>
+            <th>Loài</th>
+            <th>Tuổi</th>
+            <th>Cân nặng</th>
+            <th>Chức năng</th>
+        </tr>
+    </thead>
+
+    <tbody>
+
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Id</td>
+                <td>@item.Name</td>
+                <td>@item.Species</td>
+                <td>@item.Age</td>
+                <td>@item.Weight</td>
+
+                <td>
+
+                    <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-warning btn-sm">Sửa</a>
+
+                    <form asp-action="Delete" asp-route-id="@item.Id"
+                          method="post"
+                          style="display:inline">
+
+                        <button class="btn btn-danger btn-sm">
+                            Xóa
+                        </button>
+
+                    </form>
+
+                </td>
+
+            </tr>
+        }
+
+    </tbody>
+</table>

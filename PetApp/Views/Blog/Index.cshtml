@@ -1,0 +1,32 @@
+﻿@model List<QLChamSocThuCung.Models.Blog>
+
+<h2>Blog thú cưng</h2>
+
+<div class="row">
+
+    @foreach (var item in Model)
+    {
+
+        <div class="col-md-4">
+
+            <div class="card mb-3">
+
+                <img src="@item.Image" class="card-img-top" height="200" />
+
+                <div class="card-body">
+
+                    <h5>@item.Title</h5>
+
+                    <a href="/Blog/Detail/@item.Id" class="btn btn-primary">
+                        Xem thêm
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    }
+
+</div>

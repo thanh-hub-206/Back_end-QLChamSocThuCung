@@ -1,0 +1,734 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|d:\\back-end\\thaydai\\btlwsqlchamsocthucung\\petapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|solutionrelative:petapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|d:\\back-end\\thaydai\\btlwsqlchamsocthucung\\petapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|solutionrelative:petapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|d:\\back-end\\thaydai\\btlwsqlchamsocthucung\\petapp\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|solutionrelative:petapp\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|d:\\back-end\\thaydai\\btlwsqlchamsocthucung\\petapp\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|solutionrelative:petapp\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|d:\\back-end\\thaydai\\btlwsqlchamsocthucung\\petapp\\areas\\identity\\data\\qlchamsocthucungcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|solutionrelative:petapp\\areas\\identity\\data\\qlchamsocthucungcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|d:\\back-end\\thaydai\\btlwsqlchamsocthucung\\petapp\\controllers\\vaccinecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|solutionrelative:petapp\\controllers\\vaccinecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|d:\\back-end\\thaydai\\btlwsqlchamsocthucung\\petapp\\controllers\\shopcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|solutionrelative:petapp\\controllers\\shopcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|d:\\back-end\\thaydai\\btlwsqlchamsocthucung\\petapp\\controllers\\petcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|solutionrelative:petapp\\controllers\\petcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|d:\\back-end\\thaydai\\btlwsqlchamsocthucung\\petapp\\controllers\\checkoutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|solutionrelative:petapp\\controllers\\checkoutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|d:\\back-end\\thaydai\\btlwsqlchamsocthucung\\petapp\\controllers\\cartcontroller1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|solutionrelative:petapp\\controllers\\cartcontroller1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|d:\\back-end\\thaydai\\btlwsqlchamsocthucung\\petapp\\controllers\\blogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|solutionrelative:petapp\\controllers\\blogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|d:\\back-end\\thaydai\\btlwsqlchamsocthucung\\petapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|solutionrelative:petapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|d:\\back-end\\thaydai\\btlwsqlchamsocthucung\\petapp\\data\\migrations\\20260316195003_initidentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|solutionrelative:petapp\\data\\migrations\\20260316195003_initidentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|d:\\back-end\\thaydai\\btlwsqlchamsocthucung\\petapp\\data\\migrations\\20260316220500_addorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|solutionrelative:petapp\\data\\migrations\\20260316220500_addorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|d:\\back-end\\thaydai\\btlwsqlchamsocthucung\\petapp\\data\\migrations\\qlchamsocthucungcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|solutionrelative:petapp\\data\\migrations\\qlchamsocthucungcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|d:\\back-end\\thaydai\\btlwsqlchamsocthucung\\petapp\\models\\vaccineschedule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|solutionrelative:petapp\\models\\vaccineschedule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|d:\\back-end\\thaydai\\btlwsqlchamsocthucung\\petapp\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|solutionrelative:petapp\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|d:\\back-end\\thaydai\\btlwsqlchamsocthucung\\petapp\\models\\pet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|solutionrelative:petapp\\models\\pet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|d:\\back-end\\thaydai\\btlwsqlchamsocthucung\\petapp\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|solutionrelative:petapp\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|d:\\back-end\\thaydai\\btlwsqlchamsocthucung\\petapp\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|solutionrelative:petapp\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|d:\\back-end\\thaydai\\btlwsqlchamsocthucung\\petapp\\models\\blog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|solutionrelative:petapp\\models\\blog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|d:\\back-end\\thaydai\\btlwsqlchamsocthucung\\petapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|solutionrelative:petapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|d:\\back-end\\thaydai\\btlwsqlchamsocthucung\\petapp\\views\\vaccine\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|solutionrelative:petapp\\views\\vaccine\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|d:\\back-end\\thaydai\\btlwsqlchamsocthucung\\petapp\\views\\vaccine\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|solutionrelative:petapp\\views\\vaccine\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|d:\\back-end\\thaydai\\btlwsqlchamsocthucung\\petapp\\views\\shop\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|solutionrelative:petapp\\views\\shop\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|d:\\back-end\\thaydai\\btlwsqlchamsocthucung\\petapp\\views\\shop\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|solutionrelative:petapp\\views\\shop\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|d:\\back-end\\thaydai\\btlwsqlchamsocthucung\\petapp\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|solutionrelative:petapp\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|d:\\back-end\\thaydai\\btlwsqlchamsocthucung\\petapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|solutionrelative:petapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|d:\\back-end\\thaydai\\btlwsqlchamsocthucung\\petapp\\views\\pet\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|solutionrelative:petapp\\views\\pet\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|d:\\back-end\\thaydai\\btlwsqlchamsocthucung\\petapp\\views\\pet\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|solutionrelative:petapp\\views\\pet\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|d:\\back-end\\thaydai\\btlwsqlchamsocthucung\\petapp\\views\\pet\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|solutionrelative:petapp\\views\\pet\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|d:\\back-end\\thaydai\\btlwsqlchamsocthucung\\petapp\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|solutionrelative:petapp\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|d:\\back-end\\thaydai\\btlwsqlchamsocthucung\\petapp\\views\\blog\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|solutionrelative:petapp\\views\\blog\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|d:\\back-end\\thaydai\\btlwsqlchamsocthucung\\petapp\\views\\blog\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|solutionrelative:petapp\\views\\blog\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|d:\\back-end\\thaydai\\btlwsqlchamsocthucung\\petapp\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|solutionrelative:petapp\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|d:\\back-end\\thaydai\\btlwsqlchamsocthucung\\petapp\\views\\checkout\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|solutionrelative:petapp\\views\\checkout\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Migrations\\20260316192740_IdentityCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:PetApp\\Migrations\\20260316192740_IdentityCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Migrations\\20260316181719_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:PetApp\\Migrations\\20260316181719_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|d:\\back-end\\thaydai\\btlwsqlchamsocthucung\\petapp\\qlchamsocthucung.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|solutionrelative:petapp\\qlchamsocthucung.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|d:\\back-end\\thaydai\\btlwsqlchamsocthucung\\petapp\\data\\migrations\\20260316201714_addproducttable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|solutionrelative:petapp\\data\\migrations\\20260316201714_addproducttable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|d:\\back-end\\thaydai\\btlwsqlchamsocthucung\\petapp\\data\\migrations\\20260316201056_addproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|solutionrelative:petapp\\data\\migrations\\20260316201056_addproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|d:\\back-end\\thaydai\\btlwsqlchamsocthucung\\petapp\\data\\migrations\\20260316200041_addvaccineschedule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|solutionrelative:petapp\\data\\migrations\\20260316200041_addvaccineschedule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|d:\\back-end\\thaydai\\btlwsqlchamsocthucung\\petapp\\data\\migrations\\20260316195448_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|solutionrelative:petapp\\data\\migrations\\20260316195448_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|d:\\back-end\\thaydai\\btlwsqlchamsocthucung\\petapp\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{03FA0C3B-9406-2B96-EC9D-44B42829F157}|PetApp\\QLChamSocThuCung.csproj|solutionrelative:petapp\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CheckoutController.cs",
+              "DocumentMoniker": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Controllers\\CheckoutController.cs",
+              "RelativeDocumentMoniker": "PetApp\\Controllers\\CheckoutController.cs",
+              "ToolTip": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Controllers\\CheckoutController.cs",
+              "RelativeToolTip": "PetApp\\Controllers\\CheckoutController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T21:28:06.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PetController.cs",
+              "DocumentMoniker": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Controllers\\PetController.cs",
+              "RelativeDocumentMoniker": "PetApp\\Controllers\\PetController.cs",
+              "ToolTip": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Controllers\\PetController.cs",
+              "RelativeToolTip": "PetApp\\Controllers\\PetController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwAYAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T09:42:24.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ShopController.cs",
+              "DocumentMoniker": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Controllers\\ShopController.cs",
+              "RelativeDocumentMoniker": "PetApp\\Controllers\\ShopController.cs",
+              "ToolTip": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Controllers\\ShopController.cs",
+              "RelativeToolTip": "PetApp\\Controllers\\ShopController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T18:37:05.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "QLChamSocThuCungContext.cs",
+              "DocumentMoniker": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Areas\\Identity\\Data\\QLChamSocThuCungContext.cs",
+              "RelativeDocumentMoniker": "PetApp\\Areas\\Identity\\Data\\QLChamSocThuCungContext.cs",
+              "ToolTip": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Areas\\Identity\\Data\\QLChamSocThuCungContext.cs",
+              "RelativeToolTip": "PetApp\\Areas\\Identity\\Data\\QLChamSocThuCungContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T19:46:19.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "site.css",
+              "DocumentMoniker": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "PetApp\\wwwroot\\css\\site.css",
+              "ToolTip": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "PetApp\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAGIBAAAAAAAAAAAAAGABAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-03-13T01:40:25.406Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "site.js",
+              "DocumentMoniker": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\wwwroot\\js\\site.js",
+              "RelativeDocumentMoniker": "PetApp\\wwwroot\\js\\site.js",
+              "ToolTip": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\wwwroot\\js\\site.js",
+              "RelativeToolTip": "PetApp\\wwwroot\\js\\site.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-03-13T01:40:29.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\appsettings.json",
+              "RelativeDocumentMoniker": "PetApp\\appsettings.json",
+              "ToolTip": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\appsettings.json",
+              "RelativeToolTip": "PetApp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-15T08:38:46.72Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "PetApp\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "PetApp\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAADQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-16T18:58:21.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "VaccineController.cs",
+              "DocumentMoniker": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Controllers\\VaccineController.cs",
+              "RelativeDocumentMoniker": "PetApp\\Controllers\\VaccineController.cs",
+              "ToolTip": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Controllers\\VaccineController.cs",
+              "RelativeToolTip": "PetApp\\Controllers\\VaccineController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T18:38:20.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CartController1.cs",
+              "DocumentMoniker": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Controllers\\CartController1.cs",
+              "RelativeDocumentMoniker": "PetApp\\Controllers\\CartController1.cs",
+              "ToolTip": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Controllers\\CartController1.cs",
+              "RelativeToolTip": "PetApp\\Controllers\\CartController1.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwDMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T21:23:07.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BlogController.cs",
+              "DocumentMoniker": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Controllers\\BlogController.cs",
+              "RelativeDocumentMoniker": "PetApp\\Controllers\\BlogController.cs",
+              "ToolTip": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Controllers\\BlogController.cs",
+              "RelativeToolTip": "PetApp\\Controllers\\BlogController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwB0AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T18:36:56.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "PetApp\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "PetApp\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T18:57:57.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "20260316195003_InitIdentity.cs",
+              "DocumentMoniker": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Data\\Migrations\\20260316195003_InitIdentity.cs",
+              "RelativeDocumentMoniker": "PetApp\\Data\\Migrations\\20260316195003_InitIdentity.cs",
+              "ToolTip": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Data\\Migrations\\20260316195003_InitIdentity.cs",
+              "RelativeToolTip": "PetApp\\Data\\Migrations\\20260316195003_InitIdentity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T19:50:04.035Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "20260316220500_AddOrder.cs",
+              "DocumentMoniker": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Data\\Migrations\\20260316220500_AddOrder.cs",
+              "RelativeDocumentMoniker": "PetApp\\Data\\Migrations\\20260316220500_AddOrder.cs",
+              "ToolTip": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Data\\Migrations\\20260316220500_AddOrder.cs",
+              "RelativeToolTip": "PetApp\\Data\\Migrations\\20260316220500_AddOrder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T22:05:00.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "QLChamSocThuCungContextModelSnapshot.cs",
+              "DocumentMoniker": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Data\\Migrations\\QLChamSocThuCungContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "PetApp\\Data\\Migrations\\QLChamSocThuCungContextModelSnapshot.cs",
+              "ToolTip": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Data\\Migrations\\QLChamSocThuCungContextModelSnapshot.cs",
+              "RelativeToolTip": "PetApp\\Data\\Migrations\\QLChamSocThuCungContextModelSnapshot.cs",
+              "ViewState": "AgIAAEIBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T17:04:34.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "VaccineSchedule.cs",
+              "DocumentMoniker": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Models\\VaccineSchedule.cs",
+              "RelativeDocumentMoniker": "PetApp\\Models\\VaccineSchedule.cs",
+              "ToolTip": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Models\\VaccineSchedule.cs",
+              "RelativeToolTip": "PetApp\\Models\\VaccineSchedule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T19:59:12.785Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "PetApp\\Models\\Product.cs",
+              "ToolTip": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Models\\Product.cs",
+              "RelativeToolTip": "PetApp\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T20:10:11.169Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Pet.cs",
+              "DocumentMoniker": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Models\\Pet.cs",
+              "RelativeDocumentMoniker": "PetApp\\Models\\Pet.cs",
+              "ToolTip": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Models\\Pet.cs",
+              "RelativeToolTip": "PetApp\\Models\\Pet.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T09:43:19.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Order.cs",
+              "DocumentMoniker": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "PetApp\\Models\\Order.cs",
+              "ToolTip": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Models\\Order.cs",
+              "RelativeToolTip": "PetApp\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T21:27:00.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Models\\CartItem.cs",
+              "RelativeDocumentMoniker": "PetApp\\Models\\CartItem.cs",
+              "ToolTip": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Models\\CartItem.cs",
+              "RelativeToolTip": "PetApp\\Models\\CartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T21:22:08.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Blog.cs",
+              "DocumentMoniker": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Models\\Blog.cs",
+              "RelativeDocumentMoniker": "PetApp\\Models\\Blog.cs",
+              "ToolTip": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Models\\Blog.cs",
+              "RelativeToolTip": "PetApp\\Models\\Blog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T21:38:13.395Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Program.cs",
+              "RelativeDocumentMoniker": "PetApp\\Program.cs",
+              "ToolTip": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Program.cs",
+              "RelativeToolTip": "PetApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T08:40:42.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Views\\Vaccine\\Create.cshtml",
+              "RelativeDocumentMoniker": "PetApp\\Views\\Vaccine\\Create.cshtml",
+              "ToolTip": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Views\\Vaccine\\Create.cshtml",
+              "RelativeToolTip": "PetApp\\Views\\Vaccine\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-16T20:01:39.622Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Views\\Vaccine\\Index.cshtml",
+              "RelativeDocumentMoniker": "PetApp\\Views\\Vaccine\\Index.cshtml",
+              "ToolTip": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Views\\Vaccine\\Index.cshtml",
+              "RelativeToolTip": "PetApp\\Views\\Vaccine\\Index.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAADYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-16T18:41:18.253Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Views\\Shop\\Create.cshtml",
+              "RelativeDocumentMoniker": "PetApp\\Views\\Shop\\Create.cshtml",
+              "ToolTip": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Views\\Shop\\Create.cshtml",
+              "RelativeToolTip": "PetApp\\Views\\Shop\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-16T20:49:37.513Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Views\\Shop\\Index.cshtml",
+              "RelativeDocumentMoniker": "PetApp\\Views\\Shop\\Index.cshtml",
+              "ToolTip": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Views\\Shop\\Index.cshtml",
+              "RelativeToolTip": "PetApp\\Views\\Shop\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-16T18:42:01.653Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "PetApp\\Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "PetApp\\Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-17T14:52:31.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "PetApp\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "PetApp\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAAAHwAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-16T18:42:30.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Views\\Pet\\Create.cshtml",
+              "RelativeDocumentMoniker": "PetApp\\Views\\Pet\\Create.cshtml",
+              "ToolTip": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Views\\Pet\\Create.cshtml",
+              "RelativeToolTip": "PetApp\\Views\\Pet\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-15T10:20:51.699Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Views\\Pet\\Edit.cshtml",
+              "RelativeDocumentMoniker": "PetApp\\Views\\Pet\\Edit.cshtml",
+              "ToolTip": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Views\\Pet\\Edit.cshtml",
+              "RelativeToolTip": "PetApp\\Views\\Pet\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-15T10:28:05.623Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Views\\Pet\\Index.cshtml",
+              "RelativeDocumentMoniker": "PetApp\\Views\\Pet\\Index.cshtml",
+              "ToolTip": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Views\\Pet\\Index.cshtml",
+              "RelativeToolTip": "PetApp\\Views\\Pet\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-15T09:45:25.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "PetApp\\Views\\Cart\\Index.cshtml",
+              "ToolTip": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Views\\Cart\\Index.cshtml",
+              "RelativeToolTip": "PetApp\\Views\\Cart\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-16T21:25:05.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Detail.cshtml",
+              "DocumentMoniker": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Views\\Blog\\Detail.cshtml",
+              "RelativeDocumentMoniker": "PetApp\\Views\\Blog\\Detail.cshtml",
+              "ToolTip": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Views\\Blog\\Detail.cshtml",
+              "RelativeToolTip": "PetApp\\Views\\Blog\\Detail.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-16T21:39:42.404Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Views\\Blog\\Index.cshtml",
+              "RelativeDocumentMoniker": "PetApp\\Views\\Blog\\Index.cshtml",
+              "ToolTip": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Views\\Blog\\Index.cshtml",
+              "RelativeToolTip": "PetApp\\Views\\Blog\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-16T18:41:43.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Contact.cshtml",
+              "DocumentMoniker": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Views\\Home\\Contact.cshtml",
+              "RelativeDocumentMoniker": "PetApp\\Views\\Home\\Contact.cshtml",
+              "ToolTip": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Views\\Home\\Contact.cshtml",
+              "RelativeToolTip": "PetApp\\Views\\Home\\Contact.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-16T21:34:11.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Views\\Checkout\\Index.cshtml",
+              "RelativeDocumentMoniker": "PetApp\\Views\\Checkout\\Index.cshtml",
+              "ToolTip": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Views\\Checkout\\Index.cshtml",
+              "RelativeToolTip": "PetApp\\Views\\Checkout\\Index.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAIwCIAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-16T21:29:02.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "20260316201714_AddProductTable.cs",
+              "DocumentMoniker": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Data\\Migrations\\20260316201714_AddProductTable.cs",
+              "RelativeDocumentMoniker": "PetApp\\Data\\Migrations\\20260316201714_AddProductTable.cs",
+              "ToolTip": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Data\\Migrations\\20260316201714_AddProductTable.cs",
+              "RelativeToolTip": "PetApp\\Data\\Migrations\\20260316201714_AddProductTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T20:17:14.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "20260316201056_AddProduct.cs",
+              "DocumentMoniker": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Data\\Migrations\\20260316201056_AddProduct.cs",
+              "RelativeDocumentMoniker": "PetApp\\Data\\Migrations\\20260316201056_AddProduct.cs",
+              "ToolTip": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Data\\Migrations\\20260316201056_AddProduct.cs",
+              "RelativeToolTip": "PetApp\\Data\\Migrations\\20260316201056_AddProduct.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T20:10:56.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "20260316200041_AddVaccineSchedule.cs",
+              "DocumentMoniker": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Data\\Migrations\\20260316200041_AddVaccineSchedule.cs",
+              "RelativeDocumentMoniker": "PetApp\\Data\\Migrations\\20260316200041_AddVaccineSchedule.cs",
+              "ToolTip": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Data\\Migrations\\20260316200041_AddVaccineSchedule.cs",
+              "RelativeToolTip": "PetApp\\Data\\Migrations\\20260316200041_AddVaccineSchedule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T20:00:41.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "20260316195448_InitialCreate.cs",
+              "DocumentMoniker": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Data\\Migrations\\20260316195448_InitialCreate.cs",
+              "RelativeDocumentMoniker": "PetApp\\Data\\Migrations\\20260316195448_InitialCreate.cs",
+              "ToolTip": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Data\\Migrations\\20260316195448_InitialCreate.cs",
+              "RelativeToolTip": "PetApp\\Data\\Migrations\\20260316195448_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T19:54:48.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "PetApp\\ScaffoldingReadMe.txt",
+              "ToolTip": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "PetApp\\ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-03-16T19:22:41.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "20260316192740_IdentityCreate.cs",
+              "DocumentMoniker": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Migrations\\20260316192740_IdentityCreate.cs",
+              "RelativeDocumentMoniker": "PetApp\\Migrations\\20260316192740_IdentityCreate.cs",
+              "ToolTip": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Migrations\\20260316192740_IdentityCreate.cs",
+              "RelativeToolTip": "PetApp\\Migrations\\20260316192740_IdentityCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T19:27:41.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "20260316181719_InitialCreate.cs",
+              "DocumentMoniker": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Migrations\\20260316181719_InitialCreate.cs",
+              "RelativeDocumentMoniker": "PetApp\\Migrations\\20260316181719_InitialCreate.cs",
+              "ToolTip": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\Migrations\\20260316181719_InitialCreate.cs",
+              "RelativeToolTip": "PetApp\\Migrations\\20260316181719_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T18:17:19.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "QLChamSocThuCung.csproj",
+              "DocumentMoniker": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\QLChamSocThuCung.csproj",
+              "RelativeDocumentMoniker": "PetApp\\QLChamSocThuCung.csproj",
+              "ToolTip": "D:\\Back-end\\ThayDai\\BTLWSQLChamSocThuCung\\PetApp\\QLChamSocThuCung.csproj",
+              "RelativeToolTip": "PetApp\\QLChamSocThuCung.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-15T09:20:08.254Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

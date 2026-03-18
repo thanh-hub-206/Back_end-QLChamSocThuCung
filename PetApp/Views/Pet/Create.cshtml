@@ -1,0 +1,29 @@
+﻿@model QLChamSocThuCung.Models.Pet
+
+<h2>Thêm Thú Cưng Mới</h2>
+
+<form asp-action="Create" method="post">
+    <div class="form-group">
+        <label>Tên thú cưng</label>
+        <input asp-for="Name" class="form-control" required />
+    </div>
+    <div class="form-group">
+        <label>Loài</label>
+        <input asp-for="Species" class="form-control" />
+    </div>
+    <div class="form-group">
+        <label>Tuổi</label>
+        <input asp-for="Age" type="number" class="form-control" />
+    </div>
+    <div class="form-group">
+        <label>Cân nặng</label>
+        <input asp-for="Weight" type="number" step="0.1" class="form-control" />
+    </div>
+    <div class="form-group">
+        <label>Tên file ảnh (Image)</label>
+        <input asp-for="Image" class="form-control" />
+    </div>
+    <br />
+    <button type="submit" class="btn btn-success">Lưu lại</button>
+    <a asp-action="Index" class="btn btn-secondary">Quay lại</a>
+</form>

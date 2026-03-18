@@ -1,0 +1,33 @@
+﻿@model QLChamSocThuCung.Models.VaccineSchedule
+
+<h2>Đặt lịch tiêm vaccine</h2>
+
+<form asp-action="Create">
+
+    <div class="form-group">
+        <label>Tên thú cưng</label>
+        <input asp-for="PetName" class="form-control" />
+    </div>
+
+    <div class="form-group">
+        <label>Tên vaccine</label>
+        <input asp-for="VaccineName" class="form-control" />
+    </div>
+
+    <div class="form-group">
+        <label>Ngày tiêm</label>
+        <input asp-for="Date" type="date" class="form-control" />
+    </div>
+
+    <div class="form-group">
+        <label>Ghi chú</label>
+        <input asp-for="Note" class="form-control" />
+    </div>
+
+    <br />
+
+    <button type="submit" class="btn btn-success">
+        Đặt lịch
+    </button>
+
+</form>

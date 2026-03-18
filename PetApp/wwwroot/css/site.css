@@ -1,0 +1,391 @@
+body {
+    background: linear-gradient(to right, #a8edea, #fed6e3);
+}
+
+h2 {
+    color: #333;
+    font-weight: bold;
+}
+
+table {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.table th {
+    text-align: center;
+}
+
+.table td {
+    text-align: center;
+    vertical-align: middle;
+}
+
+.btn {
+    border-radius: 20px;
+}
+
+form {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.navbar {
+    background: #343a40 !important;
+}
+
+    .navbar a {
+        color: white !important;
+    }
+.card-hover {
+    transition: 0.3s;
+    border-radius: 15px;
+}
+
+    .card-hover:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+.card {
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.img-card {
+    position: relative;
+    height: 300px;
+    overflow: hidden;
+}
+
+    .img-card img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+.overlay {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    color: white;
+    font-size: 20px;
+    background: rgba(0,0,0,0.5);
+    padding: 5px 15px;
+    border-radius: 10px;
+}
+
+.center {
+    background: orange;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+.gallery {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    margin-bottom: 15px;
+    transition: 0.3s;
+}
+
+    .gallery:hover {
+        transform: scale(1.05);
+    }
+.btn {
+    border-radius: 20px;
+    padding: 6px 15px;
+}
+
+    .btn:hover {
+        transform: scale(1.05);
+    }
+.review-section {
+    padding: 50px 0;
+    text-align: center;
+}
+
+    .review-section h2 {
+        margin-bottom: 30px;
+    }
+
+    .review-section p {
+        font-style: italic;
+        color: #555;
+    }
+
+    .review-section h5 {
+        margin-top: 15px;
+        font-weight: bold;
+    }
+
+.partner-section {
+    padding: 50px 0;
+    text-align: center;
+}
+
+    .partner-section img {
+        width: 100px;
+        opacity: 0.7;
+        transition: 0.3s;
+    }
+
+        .partner-section img:hover {
+            opacity: 1;
+            transform: scale(1.1);
+        }
+.review-section {
+    padding: 60px 0;
+}
+
+.carousel-item {
+    padding: 20px;
+}
+
+    .carousel-item p {
+        font-style: italic;
+        font-size: 18px;
+        color: #555;
+    }
+
+    .carousel-item h5 {
+        margin-top: 15px;
+        font-weight: bold;
+    }
+.logo-slider {
+    overflow: hidden;
+    position: relative;
+    width: 100%;
+    margin-top: 30px;
+}
+
+.logo-track {
+    display: flex;
+    width: calc(200px * 12);
+    animation: scroll 20s linear infinite;
+}
+
+    .logo-track img {
+        width: 150px;
+        margin: 0 20px;
+        opacity: 0.7;
+        transition: 0.3s;
+    }
+
+        .logo-track img:hover {
+            opacity: 1;
+            transform: scale(1.1);
+        }
+
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+}
+.navbar .dropdown-menu {
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.navbar img {
+    object-fit: cover;
+}
+
+.dropdown-item:hover {
+    background-color: #f1f1f1;
+}
+.floating-contact {
+    position: fixed;
+    right: 20px;
+    bottom: 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    z-index: 999;
+}
+
+.btn-contact {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 22px;
+    text-decoration: none;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+
+.floating-contact {
+    position: fixed;
+    right: 20px;
+    bottom: 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    z-index: 999;
+}
+.contact-btn {
+    position: relative;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 22px;
+    text-decoration: none;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    transition: 0.3s;
+    overflow: hidden;
+}
+
+    .contact-btn span {
+        position: absolute;
+        right: 70px;
+        background: black;
+        color: white;
+        padding: 5px 10px;
+        border-radius: 5px;
+        white-space: nowrap;
+        opacity: 0;
+        transform: translateX(10px);
+        transition: 0.3s;
+    }
+
+    .contact-btn:hover span {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+    .contact-btn:hover {
+        transform: scale(1.1);
+    }
+
+.phone {
+    background: #1e88e5;
+}
+
+.zalo {
+    background: #00bcd4;
+}
+
+.messenger {
+    background: #0084ff;
+}
+
+.phone {
+    animation: ring 1.5s infinite;
+}
+
+@keyframes ring {
+    0% {
+        transform: rotate(0);
+    }
+
+    25% {
+        transform: rotate(10deg);
+    }
+
+    50% {
+        transform: rotate(-10deg);
+    }
+
+    75% {
+        transform: rotate(10deg);
+    }
+
+    100% {
+        transform: rotate(0);
+    }
+}
+.phone::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    background: rgba(30,136,229,0.4);
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+        opacity: 1;
+    }
+
+    100% {
+        transform: scale(1.6);
+        opacity: 0;
+    }
+}
+#banner {
+    position: relative;
+    height: 500px;
+    overflow: hidden;
+}
+
+.slide {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+}
+
+    .slide.active {
+        opacity: 1;
+    }
+
+        .slide.active img {
+            animation: zoom 4s ease forwards;
+        }
+
+@keyframes zoomPet {
+    0% {
+        transform: scale(1);
+    }
+
+    100% {
+        transform: scale(1.15);
+    }
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.caption {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+    background: rgba(0,0,0,0.4);
+    padding: 20px 30px;
+    border-radius: 15px;
+}
+
+    .caption h1 {
+        font-size: 36px;
+        margin-bottom: 10px;
+    }
+
+    .caption p {
+        font-size: 18px;
+    }
